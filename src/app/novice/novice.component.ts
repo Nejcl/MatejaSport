@@ -11,7 +11,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 export class NoviceComponent implements OnInit, AfterViewInit {
 
   Novica: Array<{id: string, position: Number, naslovna: string, naslov: string, vsebina: string}>;
-  id: string | number
+  id: number = 0;   // strictly a number
   sub: any;
 
   constructor(private dbService: DatabaseService,
@@ -20,25 +20,14 @@ export class NoviceComponent implements OnInit, AfterViewInit {
 
   ngOnInit() {
     this.route.queryParams.subscribe(params => {
-      this.id = params['id'];
+      this.id = Number(params['id']) || 0;  // ensure it's a number
       console.log('ID:', this.id);
     });
-    this.dbService.readNovice().subscribe(
-      (data) => {
-        this.Novica = data;
-        this.Novica = this.Novica.sort((a, b) =>  {
-          if (a.position > b.position) {
-              return 1;
-          }
-      
-          if (a.position < b.position) {
-              return -1;
-          }
-      
-          return 0;
-      });
-       }
-    );
+
+    this.dbService.readNovice().subscribe((data) => {
+      this.Novica = data.sort((a, b) => a.position > b.position ? 1 : (a.position < b.position ? -1 : 0));
+    });
+
     this.scrollToTop();
   }
 

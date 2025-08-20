@@ -9,8 +9,19 @@
           <div class="headertext"  [innerHTML]="Novica[id].vsebina | safehtml"></div>
       </div>
       <div class="center-container">
-        <a *ngIf="id > 0" class="novicelink" [routerLink]="['/novice']" [queryParams]="{ id: +id - 1 }" >Prejšna novica</a>
-        <a *ngIf="id < Novica.length - 1" class="novicelink" [routerLink]="['/novice']"  [queryParams]="{ id: +id + 1 }">Naslednja novica</a>
+        <a *ngIf="id > 0"
+          class="novicelink"
+          [routerLink]="['/novice']"
+          [queryParams]="{ id: id - 1 }">
+          Prejšna novica
+        </a>
+
+        <a *ngIf="id < Novica.length - 1"
+          class="novicelink"
+          [routerLink]="['/novice']"
+          [queryParams]="{ id: id + 1 }">
+          Naslednja novica
+        </a>
       </div>
 <!--
     <div *ngFor="let item of Novica; let i = index" >
