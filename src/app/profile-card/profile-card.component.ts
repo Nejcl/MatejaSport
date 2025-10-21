@@ -45,9 +45,6 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
   - Mateja šport, 2014 – , kineziološka obravnava, individualni trening, funkcionalna vadba, masaža, kinesiotaping<br>
   `;
 
-  KatjaOpis:string = `Po izobrazbi pravnica, velika ljubiteljica športa in aktivnega načina življenja, ki je tekom študentskih let in prve zaposlitve, stopila na pot uresničitve svojega poslanstva v delu osebnega trenerja in vaditelja skupinskih vadb.<br>
-  S športom se ukvarjam že od malih nog. Trenirala sem atletiko, ples, jahanje, rokomet. V obdobju študentskih let sem redno začela obiskovati različne skupinske vadbe, ki so mi ob študiju omogočile gibanje in sprostitev. Tako se je počasi začela razvijati ideja in želja, da bi se tudi sama preizkusila v vlogi trenerja.  Občasne športne aktivnosti so kmalu prerasle v sam način življenja. Vse skupaj je rezultiralo v sprejemu odločitve za pridobitev licence za trenerja funkcionalne vadbe pri Fitnes zvezi Slovenije. Delam kot osebna trenerka in vaditeljica skupinskih vadb. Redno spremljam stroko, se izobražujem in nadgrajujem svoje znanje na različnih tečajih in seminarjih. Vodim funkcionalni/funkcionalno-intervalni trening, pilates, vadbo zdrave hrbtenice in PUMP. Pri sami sestavi treningov in vodenju skrbim, da so treningi vedno varni, raznoliki ter vključujejo različne gibalne vzorce za razvoj različnih gibalnih sposobnostih. Šport je področje na katerem želim delovati, se razvijati in se preko osebnega trenerstva in vodenja skupinskih vadb dotakniti ljudi ter jim pomagati, saj gre za področje dela v katerega sama verjamem in ga tudi živim.`;
-
   MajaOpis:string = `Od malih nog sem rada v gibanju. Otroštvo in najstništvo sem preplesala, kasneje pa sem začela obiskovati skupinske vadbe in prav v Mateja športu sem začela obiskovati ure pilatesa, ki so me navdušile. Matejina vzpodbuda mi je dala zagon, da sem znanje poglobila in nadgradila na inštruktorskem tečaju Fitnes zveze Slovenije in v vodenju vadb našla nov izziv in veselje.
 
   Poučevanje me veseli. V prostem času se ukvarjam tudi z inštrukcijami matematike. Kot protiutež sedečemu načinu življenja in času preživetim za ekrani, za sprostitev in užitek obiščem kakšen hrib, obujem rolerje ali plesne čevlje, sedem na kolo ali zapnem vezi na boardu. Žogo pa poprimem le na urah pilatesa. Gibanje je privilegij, izkoristi ga.`;
@@ -78,10 +75,6 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
     {src: '/assets/ins/ana.jpg',src2: '/assets/ins/ana.jpg', name:'Ana Žontar',
     job:'Študentka dentalne medicine, praktikantka',
     description:'inštruktorica, animatorka',woman:true, show: false, opis:this.AnaOpis},
-
-    {src: '/assets/ins/katja.jpg',src2: '/assets/ins/katja.jpg', name:'Katja Žaler',
-    job:'Magistrica prava, trenerka fitnes funkcionalne vadbe (FZS)',
-    description:'inštruktorica',woman:true, show: false, opis:this.KatjaOpis},
 
     {src: '/assets/ins/Meta.jpg',src2: '/assets/ins/Meta.jpg', name:'Meta Vidic',
     job:'Univerzitetna diplomirana ekonomistka, inštruktorica pilatesa (GZS)',
