@@ -1,7 +1,12 @@
-location / {
-try_files $uri $uri/ /index.html;
-}
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
 
-location /uploads/ {
-    autoindex on;
-}
+  # Serve existing files and folders directly (php/, assets/, uploads/, main.js ...)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Everything else goes to the Angular app (e.g. /urnik, /cenik)
+  RewriteRule ^ index.html [L]
+</IfModule>
