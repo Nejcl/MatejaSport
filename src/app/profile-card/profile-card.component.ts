@@ -49,6 +49,10 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
 
   Poučevanje me veseli. V prostem času se ukvarjam tudi z inštrukcijami matematike. Kot protiutež sedečemu načinu življenja in času preživetim za ekrani, za sprostitev in užitek obiščem kakšen hrib, obujem rolerje ali plesne čevlje, sedem na kolo ali zapnem vezi na boardu. Žogo pa poprimem le na urah pilatesa. Gibanje je privilegij, izkoristi ga.`;
 
+  AlesOpis:string = `Že od malih nog je šport pomemben del mojega življenja. Zgodaj sem začel trenirati nogomet, s katerim sem se približno 10 let ukvarjal tudi tekmovalno in igral v 1. slovenski ligi. Po koncu nogometne poti sem se posvetil fitnesu, zadnjih par let pa se vse bolj posvečam tudi teku.
+  <br><br>
+  Letos maja sem opravil licenco FZS za inštruktorja funkcionalnega fitnesa. Najbolj mi ustrezajo tekaške vadbe ter IFT in Pump treningi, kjer lahko združujemo moč, vzdržljivost in dobro kontrolo telesa. Pri vadbi mi je všeč tudi energija skupine, ki človeka pogosto spodbudi, da naredi nekaj več. Prav zato mi je pomembno, da je učinkovita, raznolika in predvsem prijetna.`;
+
   KajaOpis:string = `Diplomirana kineziologinja in študentka magistrskega programa Kinezioterapije na Fakulteti za šport, maserka
   Odkar pomnim se rada gibljem in ukvarjam s športom. V otroštvu sem preizkusila precej športov,
    vendar pa me je najbolj navdušilo deskanje na snegu – prosti slog,
@@ -64,6 +68,10 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
     job:'Profesorica športne vzgoje, diplomirana kondicijska trenerka (FŠ), trenerka aerobike, pilatesa in fitnesa 3. stopnje (FZS)',
     description:'inštruktorica, maserka, osebna in kondicijska trenerka',woman: true, show: false, opis:this.MatejaOpis},
 
+    {src: '/assets/ins/Maja.jpg',src2: '/assets/ins/Maja.jpg', name:'Maja Jurančič',
+    job:'',
+    description:'inštruktorica',woman:true, show: false, opis:this.MajaOpis},
+
     {src: '/assets/ins/tjasa.jpg', src2: '/assets/ins/tjasa2.jpg',name:'Tjaša Bergant',
     job:'Mag. profesorica biologije in kemije, trenerka športne rekreacije in skupinske fitnes vadbe',
     description:'inštruktorica, receptorka',woman:true, show: false, opis:this.TjasaOpis},
@@ -72,6 +80,10 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
     job:'Dipl. zootehnik in pedagog',
     description:'inštruktorica',woman:true, show: false, opis:this.EvaOpis},
 
+    {src: '/assets/ins/ales.jpeg',src2: '/assets/ins/ales.jpeg', name:'Aleš Mohorič',
+    job:'Inštruktor funkcionalnega fitnesa (FZS)',
+    description:'inštruktor',woman:false, show: false, opis:this.AlesOpis},
+
     {src: '/assets/ins/ana.jpg',src2: '/assets/ins/ana.jpg', name:'Ana Žontar',
     job:'Študentka dentalne medicine, praktikantka',
     description:'inštruktorica, animatorka',woman:true, show: false, opis:this.AnaOpis},
@@ -79,14 +91,6 @@ export class ProfileCardComponent implements OnInit, AfterViewInit {
     {src: '/assets/ins/Meta.jpg',src2: '/assets/ins/Meta.jpg', name:'Meta Vidic',
     job:'Univerzitetna diplomirana ekonomistka, inštruktorica pilatesa (GZS)',
     description:'inštruktorica',woman:true, show: false, opis:this.MetaOpis},
-
-    {src: '/assets/ins/Maja.jpg',src2: '/assets/ins/Maja.jpg', name:'Maja Jurančič',
-    job:'',
-    description:'animatorka',woman:true, show: false, opis:this.MajaOpis},
-
-    {src: '/assets/ins/tina.jpg',src2: '/assets/ins/tina.jpg', name:'Tina Peternelj',
-    job:'Doktorica biokemije, inštruktorica pilatesa',
-    description:'inštruktorica',woman:true, show: false, opis:this.TinaOpis},
 
     {src: '/assets/ins/kaja.jpg',src2: '/assets/ins/kaja.jpg', name:'Kaja Perne',
     job:'Diplomirana kineziologinja in študentka magistrskega programa Kinezioterapije na Fakulteti za šport, maserka',
